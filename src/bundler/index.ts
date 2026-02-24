@@ -28,9 +28,10 @@ const bundle = async (rawCode: string) => {
       err: '',
     };
   } catch (err) {
+    const message = err instanceof Error ? err.message : String(err);
     return {
       code: '',
-      err: err.message,
+      err: message,
     };
   }
 };
