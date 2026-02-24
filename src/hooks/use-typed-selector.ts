@@ -1,4 +1,9 @@
 import { useSelector, TypedUseSelectorHook } from 'react-redux';
-import { RootState } from '../state';
+import { RootState } from '../store';
 
-export const useTypedSelector: TypedUseSelectorHook<RootState> = useSelector;
+type AppState = {
+  cells: NonNullable<RootState['cells']>;
+  bundles: NonNullable<RootState['bundles']>;
+};
+
+export const useTypedSelector: TypedUseSelectorHook<AppState> = useSelector;

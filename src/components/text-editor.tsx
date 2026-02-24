@@ -1,7 +1,7 @@
 import './styles/text-editor.css';
 import { useState, useEffect, useRef } from 'react';
 import MDEditor from '@uiw/react-md-editor';
-import { Cell } from '../state';
+import { Cell } from '../store';
 import { useActions } from '../hooks/use-actions';
 
 interface TextEditorProps {
